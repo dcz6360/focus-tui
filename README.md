@@ -2,12 +2,13 @@
 
 > 终端番茄钟 & 专注追踪器 —— 在终端中专注工作，用数据看见自己的进步。
 
+[![CI](https://github.com/dcz6360/focus-tui/actions/workflows/ci.yml/badge.svg)](https://github.com/dcz6360/focus-tui/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.9+-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
 ![Version](https://img.shields.io/badge/version-0.1.0-orange)
 
-<!-- 徽章为占位符，发布到 GitHub 后可替换为 shields.io 动态徽章 / CI 徽章 -->
+[English](./README.en.md)
 
 `focus-tui` 是一个纯命令行的番茄钟应用。启动后进入全屏 TUI，居中显示醒目的倒计时，
 支持开始 / 暂停 / 跳过 / 退出；每完成一个番茄钟，会话会自动记录到本地 SQLite 数据库，
@@ -71,7 +72,7 @@ pip install focus-tui
 ### 从源码安装（开发用）
 
 ```bash
-git clone https://github.com/focus-tui/focus-tui.git
+git clone https://github.com/dcz6360/focus-tui.git
 cd focus-tui
 pip install -e .
 ```
@@ -166,7 +167,12 @@ focus-tui --work 50 --break 10
 
 ```
 focus-tui/
+├── .github/
+│   └── workflows/
+│       └── ci.yml
 ├── README.md
+├── README.en.md
+├── CONTRIBUTING.md
 ├── LICENSE
 ├── .gitignore
 ├── pyproject.toml
@@ -192,6 +198,15 @@ pip install -e .
 pip install pytest
 python -m pytest tests/ -q
 ```
+
+提交 Issue 或 Pull Request 前，请先阅读 [CONTRIBUTING.md](./CONTRIBUTING.md)。
+
+---
+
+## 仓库
+
+- GitHub: https://github.com/dcz6360/focus-tui
+- Issues: https://github.com/dcz6360/focus-tui/issues
 
 ---
 
